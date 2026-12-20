@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Valid: an ID for AI agents" width="100%">
+  <img src="assets/banner.png" alt="Valid: the first AI agent ID with post-quantum encryption on Robinhood Chain" width="100%">
 </p>
 
 <h3 align="center">
