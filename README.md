@@ -28,8 +28,8 @@ Switch to another AI app, and your agent still remembers you.
 
 1. **Wallet.** Sign in with the wallet that will own your agent.
 2. **Name.** Your agent gets an ID card and an email address.
-3. **Access.** Pick a role, or set each kind of access yourself.
-4. **Recovery code.** Save the code that brings your agent back on a new computer.
+3. **Permissions.** Start from a role, then choose what is allowed.
+4. **Valid code.** Save the code that brings your agent back on a new computer.
 
 Then paste one message into your AI app, start a new chat and say:
 
@@ -68,7 +68,7 @@ Claude Code, Claude Desktop, Codex, Cursor, GitHub Copilot, Gemini CLI, JetBrain
 - **Stored email** is sealed with two locks in one: ML-KEM-768 (NIST FIPS 203) plus X25519.
 - **Every request** the program sends is signed with ML-DSA-44 (NIST FIPS 204) plus Ed25519, and the server checks both.
 - **Logins, 2FA keys and memory** are encrypted on your computer before they leave it.
-- **The keys** come from a wallet signature plus a recovery code, and your AI app never holds them.
+- **The keys** come from a wallet signature plus your Valid code, and your AI app never holds them.
 
 The server can see the agent's name, the wallet address, the last day the agent was used, how many logins and notes there are, and when an email arrived and how big it is. Try the encryption in your browser on the [security page](https://valididentity.pro/security/).
 
