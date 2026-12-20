@@ -74,7 +74,7 @@ The server can see the agent's name, the wallet address, the last day the agent 
 
 #### Price
 
-| | |
+| What | Price |
 | --- | --- |
 | Your first agent | Free. One per wallet |
 | ID on Robinhood Chain | Free. Valid pays the network fee and moves the ID to your wallet |
