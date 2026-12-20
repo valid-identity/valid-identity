@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  <img src="assets/mark.png" alt="" width="22" height="22">&nbsp;Your AI needs a valid ID. Built on Robinhood Chain.
+  <img src="assets/mark.png" alt="" width="22" height="22">&nbsp;The first AI agent ID with post-quantum encryption on Robinhood Chain.
 </h3>
 
 <p align="center">
